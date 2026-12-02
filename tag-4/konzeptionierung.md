@@ -4,7 +4,7 @@ Wie läuft ein Webprojekt von den ersten Kundengesprächen bis zum Projektabschl
 
 Es gibt nicht "den richtigen Ablauf" eines Projektes. Je nach Projektgrösse, Kunde und Firmen-Standards kann der Ablauf abweichen. Und doch gibt es einige typische Schritte und begriffe. Folgende Grafik zeigt exemplarisch, wie ein Projekt ablaufen kann:&#x20;
 
-<figure><img src="../.gitbook/assets/projektablauf (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/projektablauf.png" alt=""><figcaption></figcaption></figure>
 
 Das Konzept beinhaltet die Analyse der IST-Situation und der Konkurrenz, die Festlegung einer strategischen Stossrichtung, des Zielpublikums, die Informations-Strukturierung (Sitemap), die Planung des Vorgehens, die Gestaltung sowie Kriterien für die Kontrolle der Arbeit.
 
