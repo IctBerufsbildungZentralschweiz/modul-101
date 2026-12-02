@@ -25,6 +25,21 @@ Ein beliebter FTP-Client für Windows ist [**WinSCP**](https://winscp.net/eng/do
 
 **Achte darauf, den Download von der offiziellen Projektseite** [**winscp.net**](https://winscp.net/eng/download.php) **zu verwenden. Im Internet sind diverse Installer für WinSCP mit gebundelter Malware zu finden.**
 
+### index.html - Standard-Dateiname auf dem Server
+
+Um eine hochgeladene HTML-Datei im Bowser anzuzeigen, muss du die komplette URL im Browser eingeben, bestehend aus Domain (Host-Name), Verzeichnissen und Dateiname des HTML-Dokumentes, z.B.:&#x20;
+
+`https://www.meine-domain.ch/ordner/unterordner/kontakt.html`&#x20;
+
+Wenn du nur den Pfad ohne Dateinamen eingeben würdest, liefert der Server einen 404-Fehler (not found).&#x20;
+
+Es gibt eine Ausnahme: \
+Wenn du das Haupt-Dokument im Ordner (meist die Homepage / Startseite) als `index.html` benennst, findet der Server es auch, wenn du nur das Verzeichnis ohne Dateiname aufrufst:&#x20;
+
+`https://www.meine-domain.ch/ordner/unterordner` &#x20;
+
+⇒ Es wird automatisch nach einer Datei namens index.html (oder index.php, index.htm etc.) gesucht.&#x20;
+
 ## 🛠️ Aufgabe
 
 ![](../.gitbook/assets/ralph.png)
@@ -39,5 +54,6 @@ Veröffentliche den letzten Stand deiner Arbeit auf den FTP Server der ICT-BZ un
 4. Testen: Werden Bilder und CSS geladen? Sonst finde den Fehler.\
    Tipp: Ev. sind absolute Pfade drin.
 5. Schau dir die Seite auch auf dem Handy an.
+6. Benenne ein beliebiges HTML-Dokument als `index.html`  und teste nun, ob es auch ohne Dateinamen in der URL gefunden wird.
 
 **Probleme mit absoluten Links:** Falls Links (zu Bildern, CSS etc.) nicht relativ, sondern absolut eingefügt wurden, werden diese nach dem Veröffentlichen nicht mehr funktionieren. Bilder, CSS und ganze Webseiten werden nicht mehr gefunden. => **Nutze möglichst immer relative Links!**

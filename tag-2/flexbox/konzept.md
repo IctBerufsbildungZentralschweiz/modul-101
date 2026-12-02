@@ -2,13 +2,13 @@
 
 ## Wozu braucht man die "CSS Flexbox"?
 
-Wenn eine unbekannte Anzahl von Elementen angeordnet und ausgerichtet werden sollen, kann die Flexbox sehr nützlich sein.&#x20;
+Wenn eine unbekannte Anzahl von Elementen angeordnet und ausgerichtet werden sollen, kann die Flexbox sehr nützlich sein.
 
 **Beispiel: Navigation**
 
 Menü-Optionen werden gleichmässig verteilt:
 
-<figure><img src="../../.gitbook/assets/grafik (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/grafik (4).png" alt=""><figcaption></figcaption></figure>
 
 **Beispiel: Cards mit Newsartikeln**
 
@@ -44,8 +44,8 @@ Flexbox ist nicht einfach eine einzelne CSS-Regel, sondern ein ganzes Modul. Das
 
 ![Flex Items](../../.gitbook/assets/flex-items.svg)
 
-Während "normale" Layouts auf den Anordnungsrichtungen `display: block` (vertikal) und `display: inline` (horizontal) basieren, basiert das Flex-Layout auf den Flex-Richtungen (`flex-direction`). Die Elemente können sowohl horizontal als auch vertikal angeordnet werden:&#x20;
+Während "normale" Layouts auf den Anordnungsrichtungen `display: block` (vertikal) und `display: inline` (horizontal) basieren, basiert das Flex-Layout auf den Flex-Richtungen (`flex-direction`). Die Elemente können sowohl horizontal als auch vertikal angeordnet werden:
 
 <div align="left"><figure><img src="../../.gitbook/assets/grafik (8).png" alt=""><figcaption></figcaption></figure></div>
 
-Das Flexbox-Layout ersetzt oft das ältere System, Elemente mit `display: block` und `display: inline` anzuordnen, weil es viel flexibler und mächtiger ist.&#x20;
+Das Flexbox-Layout ersetzt oft das ältere System, Elemente mit `display: block` und `display: inline` anzuordnen, weil es viel flexibler und mächtiger ist.

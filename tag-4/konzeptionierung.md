@@ -1,14 +1,14 @@
-# Konzeptionierung
+# Ablauf eines Webprojektes
 
-## Ablauf eines Webprojektes
+Wie läuft ein Webprojekt von den ersten Kundengesprächen bis zum Projektabschluss ab?&#x20;
 
-Natürlich gibt es nicht _den_ «Ablauf eines Webprojektes». Trotzdem zeigen die Folien exemplarisch auf, wie ein solcher Ablauf aussehen könnte
+Es gibt nicht "den richtigen Ablauf" eines Projektes. Je nach Projektgrösse, Kunde und Firmen-Standards kann der Ablauf abweichen. Und doch gibt es einige typische Schritte und begriffe. Folgende Grafik zeigt exemplarisch, wie ein Projekt ablaufen kann:&#x20;
 
-{% file src="../.gitbook/assets/Erklaerung_Webprojektablauf.pdf" %}
+<figure><img src="../.gitbook/assets/projektablauf (2).png" alt=""><figcaption></figcaption></figure>
 
-Ein Auftrag beginnt meistens nicht mit der Realisation, sondern zuerst mit einem Konzept: Das Konzept beinhaltet die Analyse der IST-Situation, die Festlegung einer strategischen Stossrichtung, die Prüfung von möglichen Lösungsvarianten, die Planung des Vorgehens sowie Kriterien für die Kontrolle der Arbeit.
+Das Konzept beinhaltet die Analyse der IST-Situation und der Konkurrenz, die Festlegung einer strategischen Stossrichtung, des Zielpublikums, die Informations-Strukturierung (Sitemap), die Planung des Vorgehens, die Gestaltung sowie Kriterien für die Kontrolle der Arbeit.
 
-Natürlich führen viele Wege nach Rom. Der Detaillierungsgrad des Konzeptes ist meistens abhängig von der Grösse und der Komplexität des Projektes. Im Folgenden werden einige Hilfsmittel und Konzepte vorgestellt, wie man ein Website-Konzept erstellen könnte - die Liste ist jedoch nicht als vollständig und abschliessend zu betrachten.
+Im Folgenden werden einige Hilfsmittel und Konzepte vorgestellt, wie man ein Website-Konzept erstellen könnte - die Liste ist jedoch nicht als vollständig und abschliessend zu betrachten.
 
 ## Analyse der Ist-Situation: Wettbewerbsanalyse
 

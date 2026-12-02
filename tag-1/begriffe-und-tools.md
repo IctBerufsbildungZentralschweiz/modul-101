@@ -23,19 +23,19 @@ Empfohlene Extensions für VS Code: "HTML CSS Support" von ecmel, "Live Server" 
 
 **Validierung:** [HTML-Validator](https://validator.w3.org/) und [CSS-Validator](https://jigsaw.w3.org/css-validator/)
 
-**Testen und Fehlersuche:** \
-Dein Browser bietet dir umfangreiche **Entwicklertools**. \
-Mit Rechts-Klick & "Untersuchen" auf ein Element einer Website oder die Taste `F12` öffnen sich die Entwickler-Tools. \
-Bei **Safari** müssen die Entwicklertools ev. zuerst frei geschaltet werden: \
+**Testen und Fehlersuche:**\
+Dein Browser bietet dir umfangreiche **Entwicklertools**.\
+Mit Rechts-Klick & "Untersuchen" auf ein Element einer Website oder die Taste `F12` öffnen sich die Entwickler-Tools.\
+Bei **Safari** müssen die Entwicklertools ev. zuerst frei geschaltet werden:\
 Safari > Einstellungen > Erweitert > „Funktionen für Webentwickler anzeigen“.
 
 **Veröffentlichung:** FTP-Tools wie [WinSCP](https://winscp.net/eng/download.php) oder [FileZilla](https://filezilla-project.org/).
 
-**Achtung bei FileZilla**: Nutze NICHT den grossen Download-Button! \
-Damit kann zusätzliche unerwünschte Partner-Software installiert werden: \
+**Achtung bei FileZilla**: Nutze NICHT den grossen Download-Button!\
+Damit kann zusätzliche unerwünschte Partner-Software installiert werden:\
 \
-&#x20;![](<../.gitbook/assets/grafik (11).png>)\
+![](<../.gitbook/assets/grafik (11).png>)\
 \
-Diese muss man beim Setup sehr aufmerksam deaktivieren. Nutze stattdessen aus der [Download-Liste](https://filezilla-project.org/download.php?show_all=1) die neueste Version, diese ist "sauber": \
+Diese muss man beim Setup sehr aufmerksam deaktivieren. Nutze stattdessen aus der [Download-Liste](https://filezilla-project.org/download.php?show_all=1) die neueste Version, diese ist "sauber":\
 \
-![](<../.gitbook/assets/grafik (13).png>)
+![](<../.gitbook/assets/grafik (12).png>)
