@@ -90,7 +90,7 @@ Die Informationsarchitektur ist eine der zentralen Aufgaben jedes Konzeptes, wen
 
 Wireframe bedeutet so viel wie Drahtgerüst und ist eine schnelle und grobe Wiedergabe eines Designs.
 
-![Wireframe](../.gitbook/assets/wireframe.jpg)
+![Wireframe-Beispiele von miro.com](../.gitbook/assets/Miro_Wireframe_Vorlage.webp)
 
 Mit einem Wireframe sollten folgende W-Fragen beantwortet werden:
 
