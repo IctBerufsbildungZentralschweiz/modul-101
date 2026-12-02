@@ -2,7 +2,7 @@
 
 Die Aufgabendateien findest du in der Datei «newsportal.zip». Lade die Datei herunter und entpacke das Zip-Archiv.
 
-{% file src="../../.gitbook/assets/newsportal.zip" %}
+{% file src="../../.gitbook/assets/newsportal (2).zip" %}
 Download Aufgabendateien
 {% endfile %}
 

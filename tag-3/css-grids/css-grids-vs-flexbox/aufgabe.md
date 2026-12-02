@@ -1,13 +1,13 @@
 # 🛠️ Grids vs. Flexbox Aufgabe
 
-Bildet Gruppen von 3 Personen und überlegt euch, wie sich das vorgefertigte Design am besten in HTML und CSS umsetzen lässt. Macht euch Gedanken darüber...
+Bildet Gruppen von 3 Personen und und schaut euch das Design folgender Website an:&#x20;
 
-* ...wo der Einsatz von Grids sinnvoll ist.
-* ...wo der Einsatz von Flexbox sinnvoll ist.
-* ...wo ihr welche semantischen Tags einsetzt.
-
-Zeichnet dazu die entsprechenden Bereiche im Design ein und notiert die dazugehörigen Tags und CSS-Attribute.
-
-{% file src="../../../.gitbook/assets/221121_Design_Hochzeit.pdf" %}
+{% file src="../../../.gitbook/assets/Flexbox-vs-Grid_Simons-Kaffee.pdf" %}
 Design einer Hochzeitswebsite
 {% endfile %}
+
+Überlegt euch Abschnitt für Abschnitt, ...
+
+* ...wo der Einsatz von Grids sinnvoller ist.
+* ...wo der Einsatz von Flexbox sinnvoller ist.
+* ...wo beides gut geeinget ist.

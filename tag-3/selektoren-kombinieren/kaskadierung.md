@@ -25,9 +25,9 @@ CSS ist ein Akronym für **\*Cascading** Style Sheets\*. Bei der Kaskadierung ge
 
 Es entscheiden drei Faktoren darüber, welche CSS-Regel «gewinnt»:
 
-1. [Wichtigkeit](07-kaskadierung.md#wichtigkeit)
-2. [Spezifizierung](07-kaskadierung.md#spezifizierung)
-3. [Platzierung / Reihenfolge](07-kaskadierung.md#platzierung-reihenfolge)
+1. [Wichtigkeit](kaskadierung.md#wichtigkeit)
+2. [Spezifizierung](kaskadierung.md#spezifizierung)
+3. [Platzierung / Reihenfolge](kaskadierung.md#platzierung-reihenfolge)
 
 **Beispiel:** Ein Link bekommt generell eine bestimmte Farbe, in der Navigation soll sie aber mit einer anderen Farbe überschrieben werden. Wer gewinnt?
 
@@ -60,7 +60,7 @@ Eine CSS-Regel ist umso stärker, je spezifischer der Selektor definiert wurde.
 
 ### Platzierung / Reihenfolge
 
-Sind sowohl [Spezifizierung](07-kaskadierung.md#spezifizierung) als auch [Wichtigkeit](07-kaskadierung.md#wichtigkeit-important) von zwei Selektoren identisch, entscheidet schlussendlich die Platzierung. Die Regel, die als letztes kommt, überschreibt die vorherigen.
+Sind sowohl [Spezifizierung](kaskadierung.md#spezifizierung) als auch [Wichtigkeit](kaskadierung.md#wichtigkeit-important) von zwei Selektoren identisch, entscheidet schlussendlich die Platzierung. Die Regel, die als letztes kommt, überschreibt die vorherigen.
 
 ```css
 p {

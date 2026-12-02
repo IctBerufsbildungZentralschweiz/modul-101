@@ -1,4 +1,4 @@
-# CSS Grid Layouts & Platzierung
+# CSS-Grid Layouts & Platzierung
 
 ## 🛠️ Aufgabe
 
@@ -13,11 +13,11 @@ Untersuche folgende 3 Websites mit den Browser-Entwicklerwerkzeugen und finde he
 Es gibt viele Arten, wie Grids für Layouts genutzt werden können.\
 Wir schauen hier folgende verbreitete Varianten an:
 
-[**Layout mit benannten Grid Areas (Named Grid Areas)**](grid-layout-und-platzierung.md#layout-mit-benannten-grid-areas-named-grid-areas)
+[**Layout mit benannten Grid Areas (Named Grid Areas)**](grid-layouts-und-platzierung.md#layout-mit-benannten-grid-areas-named-grid-areas)
 
 ![](../../.gitbook/assets/named-grid-areas.png)
 
-[**Layout mit Grid-Linien (Grid Line Placement)**](grid-layout-und-platzierung.md#layout-mit-grid-linien-grid-line-placement)
+[**Layout mit Grid-Linien (Grid Line Placement)**](grid-layouts-und-platzierung.md#layout-mit-grid-linien-grid-line-placement)
 
 ![](../../.gitbook/assets/guardian-grid.png)
 
@@ -26,8 +26,6 @@ Wir schauen hier folgende verbreitete Varianten an:
 Es kann z.B. das Grundlayout mit Named Grid Areas erstellt sein, im Content (`<main>)` kann ein Linien-Grid eingesetzt werden:
 
 ![](../../.gitbook/assets/grafik.png)
-
-
 
 ## Benannte Grid Areas (Named Grid Areas)
 
@@ -80,8 +78,6 @@ aside   { grid-area: sidebar; }
 ```
 
 Siehe [https://codepen.io/anon/pen/ooZVoG](https://codepen.io/anon/pen/ooZVoG).
-
-
 
 ## Grid-Linien (Grid Line Placement)
 
